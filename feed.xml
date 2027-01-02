@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Persi Status</title>
+  <subtitle>Incidents on Persi services</subtitle>
+  <id>https://status.persi.dev/</id>
+  <link href="https://status.persi.dev/"/>
+  <link rel="self" type="application/atom+xml" href="https://status.persi.dev/feed.xml"/>
+  <updated>2026-12-28T15:07:05.829Z</updated>
+  <author><name>Persi Status</name></author>
+  <entry>
+    <id>https://status.persi.dev/#release:v1.3.46/2026-12-28T15:07:05.829Z/resolved</id>
+    <title>Resolved: v1.3.46 is not out for every platform yet</title>
+    <updated>2026-12-28T15:07:05.829Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Install scripts, Windows download, Linux download, Update feeds"/>
+    <content type="text">Install scripts, Windows download, Linux download, Update feeds
+
+The files of v1.3.46 are attached, or a newer release replaced it.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#release:v1.3.46/2026-12-28T07:52:54.763Z/identified</id>
+    <title>Identified: v1.3.46 is not out for every platform yet</title>
+    <updated>2026-12-28T07:52:54.763Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Install scripts, Windows download, Linux download, Update feeds"/>
+    <content type="text">Install scripts, Windows download, Linux download, Update feeds
+
+v1.3.46 was published on December 28, 2026 at 05:50 UTC without its Windows and Linux files. Downloads, install scripts and updates kept serving v1.3.45, so nothing was down. Until 2026-12-28 12:55 UTC this page showed four outages for it. That was wrong: a late release needs attention and is not an outage. The record is corrected and the four alerts are this one.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#written:2026-12-28-test-of-the-status-page-incident-process/2026-12-28T07:34:00.000Z/resolved</id>
+    <title>Resolved: Test of the status page incident process</title>
+    <updated>2026-12-28T07:34:00.000Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Documentation"/>
+    <content type="text">Documentation
+
+The test is over. Nothing was broken.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#written:2026-12-28-test-of-the-status-page-incident-process/2026-12-28T07:31:00.000Z/investigating</id>
+    <title>Investigating: Test of the status page incident process</title>
+    <updated>2026-12-28T07:31:00.000Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Documentation"/>
+    <content type="text">Documentation
+
+This is a test of the incident process. Nothing is broken and nothing changes for you.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797989765689/2026-12-23T01:53:46.456Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: Timed out</title>
+    <updated>2026-12-23T01:53:46.456Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797989765689/2026-12-23T01:24:09.667Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: Timed out</title>
+    <updated>2026-12-23T01:24:09.667Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797856642123/2026-12-21T13:07:18.001Z/resolved</id>
+    <title>Resolved: Update feed: Service update manifest: Slow response (6531 ms)</title>
+    <updated>2026-12-21T13:07:18.001Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797856642123/2026-12-21T12:22:49.347Z/investigating</id>
+    <title>Investigating: Update feed: Service update manifest: Slow response (6531 ms)</title>
+    <updated>2026-12-21T12:22:49.347Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:persi-install:1796886016217/2026-12-18T16:43:03.113Z/resolved</id>
+    <title>Resolved: Install script: HTTP 404</title>
+    <updated>2026-12-18T16:43:03.113Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Install scripts"/>
+    <content type="text">Install scripts
+
+The script answered again on December 18, 2026, after about 8.4 days. Nobody was told at the time, because this page sent no alert; it now opens an issue for every incident. The check kept failing until December 24 for another reason, a monitoring error: it expected an old address while the script was up.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797430594482/2026-12-16T16:14:44.235Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: Slow response (9184 ms)</title>
+    <updated>2026-12-16T16:14:44.235Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1797431140845/2026-12-16T16:14:44.235Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): Slow response (6701 ms)</title>
+    <updated>2026-12-16T16:14:44.235Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1797431140845/2026-12-16T14:16:34.482Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): Slow response (6701 ms)</title>
+    <updated>2026-12-16T14:16:34.482Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797430594482/2026-12-16T14:07:38.582Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: Slow response (9184 ms)</title>
+    <updated>2026-12-16T14:07:38.582Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1797412075139/2026-12-16T09:26:48.685Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): Slow response (13405 ms)</title>
+    <updated>2026-12-16T09:26:48.685Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1797412075139/2026-12-16T08:53:04.409Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): Slow response (13405 ms)</title>
+    <updated>2026-12-16T08:53:04.409Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1797353615029/2026-12-15T17:29:07.675Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): Slow response (6625 ms)</title>
+    <updated>2026-12-15T17:29:07.675Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797353615029/2026-12-15T17:29:07.675Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: Slow response (6132 ms)</title>
+    <updated>2026-12-15T17:29:07.675Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1797353615029/2026-12-15T16:45:07.567Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): Slow response (6625 ms)</title>
+    <updated>2026-12-15T16:45:07.567Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797353615029/2026-12-15T16:45:07.567Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: Slow response (6132 ms)</title>
+    <updated>2026-12-15T16:45:07.567Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797336765309/2026-12-15T12:50:30.814Z/resolved</id>
+    <title>Resolved: Update feed: Service update manifest: Slow response (8587 ms)</title>
+    <updated>2026-12-15T12:50:30.814Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1797336765309/2026-12-15T11:53:27.707Z/investigating</id>
+    <title>Investigating: Update feed: Service update manifest: Slow response (8587 ms)</title>
+    <updated>2026-12-15T11:53:27.707Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:persi-install:1796886016217/2026-12-10T06:42:04.671Z/identified</id>
+    <title>Identified: Install script: HTTP 404</title>
+    <updated>2026-12-10T06:42:04.671Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Install scripts"/>
+    <content type="text">Install scripts
+
+https://persi.dev/install.sh returned HTTP 404 from the day persi.dev went live. The one-line install command failed. The download page and the installers on it were not affected.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1794209655651/2026-11-09T08:38:23.590Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): Slow response (11680 ms)</title>
+    <updated>2026-11-09T08:38:23.590Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1794209655651/2026-11-09T08:38:23.590Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: HTTP 504</title>
+    <updated>2026-11-09T08:38:23.590Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1794209655651/2026-11-09T07:20:51.341Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): Slow response (11680 ms)</title>
+    <updated>2026-11-09T07:20:51.341Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1794209655651/2026-11-09T07:20:51.341Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: HTTP 504</title>
+    <updated>2026-11-09T07:20:51.341Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1794202048459/2026-11-09T06:55:08.574Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): HTTP 504</title>
+    <updated>2026-11-09T06:55:08.574Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1794202048459/2026-11-09T06:55:08.574Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: HTTP 504</title>
+    <updated>2026-11-09T06:55:08.574Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1794202048459/2026-11-09T05:18:21.761Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): HTTP 504</title>
+    <updated>2026-11-09T05:18:21.761Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1794202048459/2026-11-09T05:18:21.761Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: HTTP 504</title>
+    <updated>2026-11-09T05:18:21.761Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1794127986192/2026-11-08T11:33:49.222Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): Slow response (11433 ms)</title>
+    <updated>2026-11-08T11:33:49.222Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1794127986192/2026-11-08T11:33:49.222Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: HTTP 504</title>
+    <updated>2026-11-08T11:33:49.222Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1794127986192/2026-11-08T08:45:03.270Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): Slow response (11433 ms)</title>
+    <updated>2026-11-08T08:45:03.270Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1794127986192/2026-11-08T08:45:03.270Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: HTTP 504</title>
+    <updated>2026-11-08T08:45:03.270Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1793888278173/2026-11-05T15:53:32.735Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: Slow response (8935 ms)</title>
+    <updated>2026-11-05T15:53:32.735Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1793888278173/2026-11-05T15:08:20.131Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): Slow response (8902 ms)</title>
+    <updated>2026-11-05T15:08:20.131Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1793888278173/2026-11-05T14:08:41.806Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): Slow response (8902 ms)</title>
+    <updated>2026-11-05T14:08:41.806Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1793888278173/2026-11-05T14:08:41.806Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: Slow response (8935 ms)</title>
+    <updated>2026-11-05T14:08:41.806Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1793869735806/2026-11-05T09:37:46.996Z/resolved</id>
+    <title>Resolved: Downloads: macOS installer (Apple silicon): Slow response (9567 ms)</title>
+    <updated>2026-11-05T09:37:46.996Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1793869735806/2026-11-05T09:37:46.996Z/resolved</id>
+    <title>Resolved: Update feed: macOS update feed: Slow response (10626 ms)</title>
+    <updated>2026-11-05T09:37:46.996Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks pass again.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:downloads:1793869735806/2026-11-05T08:53:25.425Z/investigating</id>
+    <title>Investigating: Downloads: macOS installer (Apple silicon): Slow response (9567 ms)</title>
+    <updated>2026-11-05T08:53:25.425Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="macOS download"/>
+    <content type="text">macOS download
+
+Our checks found this problem.</content>
+  </entry>
+  <entry>
+    <id>https://status.persi.dev/#probe:updates:1793869735806/2026-11-05T08:53:25.425Z/investigating</id>
+    <title>Investigating: Update feed: macOS update feed: Slow response (10626 ms)</title>
+    <updated>2026-11-05T08:53:25.425Z</updated>
+    <link href="https://status.persi.dev/"/>
+    <category term="Update feeds"/>
+    <content type="text">Update feeds
+
+Our checks found this problem.</content>
+  </entry>
+</feed>

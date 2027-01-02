@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-base="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Persi Status</title>
+    <meta name="description" content="Live status of Persi: the Connect relay, sign-in, the website, downloads for macOS, Windows and Linux, and updates." />
+    <link rel="icon" href="assets/persi.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/atom+xml" title="Persi Status incidents" href="feed.xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        const saved = localStorage.getItem('sw-status-theme');
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="https://persi.dev/" aria-label="Persi home">
+        <img src="assets/persi.svg" alt="" width="28" height="28" />
+        <span>Persi <span class="muted">Status</span></span>
+      </a>
+      <nav class="top-links">
+        <a href="https://persi.dev/docs/">Docs</a>
+        <a href="https://persi.dev/download/">Download</a>
+        <a href="feed.xml">Feed</a>
+        <button id="theme-toggle" type="button" class="icon-button" aria-label="Switch to dark theme">◐</button>
+      </nav>
+    </header>
+    <main id="main" aria-busy="true">
+      <section id="banner" class="banner" data-level="unknown">
+        <span class="banner-icon" aria-hidden="true"></span>
+        <div>
+          <h1 id="banner-title">Loading status…</h1>
+          <p id="banner-description" class="muted"></p>
+          <p id="banner-age" class="muted small"></p>
+        </div>
+      </section>
+      
+      <section id="incidents" class="card" hidden>
+        <h2 class="card-title">Open incidents</h2>
+        <ul id="incident-list" class="rows"></ul>
+      </section>
+      <div id="groups"></div>
+      <section id="past" class="card" hidden></section>
+      <p class="muted small footnote">Checks run about every 10 minutes from GitHub Actions. A run can start late, so a gap of 20 minutes is normal; the page updates a few minutes after each check. An incident opens after two failed checks in a row and closes after two good ones. Each bar is one UTC day in the worst status seen that day; a single failed check among many shows as Needs attention. Providers show their own public status pages. Data: <a href="status.json">status.json</a> (<a href="https://github.com/anton-abyzov/persi-status#statusjson">format</a>), <a href="history.json">history.json</a>, <a href="incidents.json">incidents.json</a>, <a href="feed.xml">incident feed</a>.</p>
+    </main>
+    <div id="day-popover" class="popover" role="tooltip" hidden></div>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>
